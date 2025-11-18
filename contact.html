@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Laasya Lagu</title>
+  <meta name="description" content="Contact Laasya Lagu for projects, freelance or collaborations." />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Laasya <span>Lagu</span></a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-heading">
+      <h1>Contact</h1>
+      <p class="lead">I’m open to interesting projects and collaborations. Drop a message — I usually reply within a few days.</p>
+    </section>
+
+    <section class="contact-grid">
+      <form id="contactForm" class="contact-card" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required minlength="2">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or question" required minlength="10"></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send message</button>
+          <div id="formStatus" role="status" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <aside class="contact-info card">
+        <h3>Contact details</h3>
+        <p>Email: <a href="mailto:laasya.lagu@example.com">laasya.lagu@example.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/" target="_blank" rel="noreferrer">linkedin.com/in/laasya</a></p>
+        <p>GitHub: <a href="https://github.com/" target="_blank" rel="noreferrer">github.com/laasya</a></p>
+        <p class="muted">Prefer privacy? Mention it in your message and I’ll follow up by email.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-4"></span> Laasya Lagu</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
