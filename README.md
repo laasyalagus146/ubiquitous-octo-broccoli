@@ -1,4 +1,3 @@
-Deployment link =
+Deployment link ="https://laasyalagus146.github.io/ubiquitous-octo-broccoli/"
 
-Repository link = # ubiquitous-octo-broccoli
-# ubiquitous-octo-broccoli
+Repository link ="
